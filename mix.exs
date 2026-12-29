@@ -2,7 +2,7 @@
 defmodule MixDependencySubmission.MixProject do
   use Mix.Project
 
-  @version "1.3.3"
+  @version "1.3.5"
   @source_url "https://github.com/erlef/mix-dependency-submission"
   @description "Calculates dependencies for Mix and submits the list to the GitHub Dependency Submission API"
 
@@ -10,7 +10,7 @@ defmodule MixDependencySubmission.MixProject do
     [
       app: :mix_dependency_submission,
       version: @version,
-      elixir: "1.20.3",
+      elixir: "~> 1.20",
       start_permanent: Mix.env() == :prod,
       deps: deps(),
       archives: archives(),
@@ -90,9 +90,9 @@ defmodule MixDependencySubmission.MixProject do
       {:jason, "~> 1.4"},
       {:optimus, "~> 0.6.0"},
       {:plug, "~> 1.0", only: [:test]},
-      {:purl, "~> 0.3.0"},
-      {:req, "~> 0.5.6"},
-      {:sbom, "~> 0.10.0"},
+      {:purl, "~> 0.5.0"},
+      {:req, "~> 0.7.4"},
+      {:sbom, "~> 0.12.0"},
       {:styler, "~> 1.1", only: [:dev, :test], runtime: false}
     ]
   end
